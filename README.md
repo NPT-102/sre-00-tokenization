@@ -1,3 +1,23 @@
+# SpeedRunEthereum · 00 · Tokenization
+
+Ứng dụng tạo và chuyển NFT ERC-721 theo [đề bài Tokenization](https://speedrunethereum.com/challenge/tokenization).
+
+- Mở **My NFTs**, dùng **Mint NFT** để tạo NFT rồi điền địa chỉ người nhận vào **Transfer To** và nhấn **Send**.
+- Mở **Debug Contracts → YourCollectible → ownerOf**, nhập mã NFT và chọn **Read** để xác nhận chủ sở hữu.
+- Mở **Transfers** để đối chiếu các sự kiện chuyển NFT.
+
+## Chạy thử trên Hardhat
+
+Cài Node.js từ 22.13 và Yarn. Chạy `yarn install` tại thư mục gốc. Chọn `chains.hardhat` trong `packages/nextjs/scaffold.config.ts` khi thử trên máy.
+
+1. Terminal 1 chạy `yarn chain`.
+2. Terminal 2 chạy `yarn deploy` rồi `yarn test`.
+3. Terminal 3 chạy `yarn start`, sau đó mở [My NFTs](http://localhost:3000/myNFTs).
+
+Hợp đồng nằm tại `packages/hardhat/contracts/YourCollectible.sol`. Giao diện nằm tại `packages/nextjs/app/myNFTs`.
+
+---
+
 # 🏗 Scaffold-ETH 2
 
 <h4 align="center">
