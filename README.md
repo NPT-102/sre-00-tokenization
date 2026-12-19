@@ -6,6 +6,10 @@
 - Mở **Debug Contracts → YourCollectible → ownerOf**, nhập mã NFT và chọn **Read** để xác nhận chủ sở hữu.
 - Mở **Transfers** để đối chiếu các sự kiện chuyển NFT.
 
+## Ethereum Sepolia (11155111)
+
+[YourCollectible trên Etherscan](https://sepolia.etherscan.io/address/0xce42f8cfe80fd4c5eb866f21383bbbd4e8df4592#code)
+
 ## Chạy thử trên Hardhat
 
 Cài Node.js từ 22.13 và Yarn. Chạy `yarn install` tại thư mục gốc. Chọn `chains.hardhat` trong `packages/nextjs/scaffold.config.ts` khi thử trên máy.
